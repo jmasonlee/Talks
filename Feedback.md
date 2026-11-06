@@ -1,5 +1,7 @@
 # Why Feedback Fails (and how it actually works)
 
+[Recording - Seattle Software Crafters, Oct 2026](https://www.youtube.com/watch?v=GlD4gfLcR-s)
+
 ## Talk Resources
 ### Bibliography
 
